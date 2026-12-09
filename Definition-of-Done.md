@@ -1,9 +1,9 @@
-- Offline-Fähigkeit (NF01): Feature funktioniert ohne Internetverbindung (Ausnahme: expliziter Modulkatalog-Download).
+- Offline Capability (NF01): Feature works without an internet connection (exception: explicit module catalog download).
 
-- Einheitliches UI & Themes (NF02, NF06): Nutzt zentrale Design-Komponenten, funktioniert im Hell- und Dunkelmodus sowie auf allen unterstützten Bildschirmgrößen.
+- Consistent UI & Themes (NF02, NF06): Uses shared design components and supports light/dark mode as well as all supported screen sizes.
 
-- 3-Klick-Regel (NF03): Häufige Aktionen sind in maximal 3 Bedienschritten erreichbar.
+- 3-Step Rule (NF03): Frequently used actions are reachable in at most 3 user steps.
 
-- Persistenz (NF04): Daten überstehen einen regulären App-Neustart verlustfrei.
+- Persistence (NF04): Data survives a regular app restart without loss.
 
-- Performance & Datenschutz (NF07, NF08): Flüssige Bedienung auf Android-Zielgeräten; keine ungefragte externe Datenübertragung.
+- Performance & Privacy (NF07, NF08): Smooth operation on target Android devices; no unprompted external data transmission.
