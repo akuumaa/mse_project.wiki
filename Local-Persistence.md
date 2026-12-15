@@ -65,5 +65,5 @@ Room database schemas are exported to `shared/schemas/`.
 
 ## References
 
-- [[Room Kotlin Multiplatform](https://developer.android.com/kotlin/multiplatform/room)](https://developer.android.com/kotlin/multiplatform/room)
-- [[Room 3 Release Notes](https://developer.android.com/jetpack/androidx/releases/room3)](https://developer.android.com/jetpack/androidx/releases/room3)
+- [Room Kotlin Multiplatform](https://developer.android.com/kotlin/multiplatform/room)
+- [Room 3 Release Notes](https://developer.android.com/jetpack/androidx/releases/room3)
