@@ -4,11 +4,11 @@ On Mind is a modular, offline-first productivity application built with Kotlin M
 
 ## Project Management
 
-- [[Definition of Done](https://github.com/akuumaa/mse_project/wiki/Home/Definition-of-Done)](Definition-of-Done)
+- [[Definition of Done](https://github.com/akuumaa/mse_project/wiki/Home/Definition-of-Done)]
 
 ## Architecture
 
-- [[Local Persistence](https://github.com/akuumaa/mse_project/wiki/Local-Persistence)](Local-Persistence)
+- [[Local Persistence](https://github.com/akuumaa/mse_project/wiki/Local-Persistence)]
 
 ## Documentation
 
